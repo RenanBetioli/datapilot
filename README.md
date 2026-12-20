@@ -1,5 +1,7 @@
 # DataPilot — beta de investigação offline
 
+![DataPilot: pergunta fechada, plano com SQL revisável, aprovação explícita, dados sintéticos e decomposição em pontos percentuais; IA opcional experimental fora dos cálculos](docs/overview.svg)
+
 **Beta experimental:** análise determinística de dados sintéticos, não um agente de investigação geral. A integração opcional com o Hermes não foi validada ponta a ponta com o provedor real e pode não funcionar. Não use com dados reais nem em produção.
 
 O SQLite é criado em memória a cada consulta; não lê arquivos nem bancos externos. Os dados, planos e cálculos estão em `datapilot.py`. A IA opcional só é acionada por um botão separado, conforme descrito abaixo.
