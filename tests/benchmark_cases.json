@@ -1,0 +1,16 @@
+[
+  {"question":"Como variou a conversão por segmento no cenário queda?","expected":"segment:queda"},
+  {"question":"Comparar taxa de conversão por canais no cenário mix?","expected":"channel:mix"},
+  {"question":"COMPARE A CONVERSÃO POR SEGMENTOS NO CENÁRIO MIX","expected":"segment:mix"},
+  {"question":"Como variou conversao por canal?","expected":"channel:queda"},
+  {"question":"Comparar a taxa de conversão por segmento","expected":"segment:queda"},
+  {"question":"Compare conversão por canal no cenário queda","expected":"channel:queda"},
+  {"question":"Como variou a receita por canal?","expected":null},
+  {"question":"Por que a conversão caiu?","expected":null},
+  {"question":"Compare conversão por canal e estado no cenário mix","expected":null},
+  {"question":"Compare taxa de conversão por país","expected":null},
+  {"question":"Mostre conversão por canal no cenário mix","expected":null},
+  {"question":"Compare conversão por segmento no cenário desconhecido","expected":null},
+  {"question":"Compare conversão por canal; DROP TABLE funnel","expected":null},
+  {"question":"Compare conversão por canal em 2024","expected":null}
+]
